@@ -1,4 +1,4 @@
-import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs } from "react-icons/fa";
+import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaNextJs } from "react-icons/fa";
 import { SiTailwindcss } from "react-icons/si";
 
 const Hero = () => {
@@ -77,6 +77,7 @@ const Hero = () => {
             <FaReact className="cursor-pointer hover:text-emerald-600 hover:-translate-y-2 transition duration-300" />
             <SiTailwindcss className="cursor-pointer hover:text-emerald-600 hover:-translate-y-2 transition duration-300" />
             <FaNodeJs className="cursor-pointer hover:text-emerald-600 hover:-translate-y-2 transition duration-300" />
+            <FaNextJs className="cursor-pointer hover:text-emerald-600 hover:-translate-y-2 transition duration-300" />
 
           </div>
         </div>

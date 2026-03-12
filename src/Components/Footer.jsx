@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-gray-300 py-10 md:py-14 overflow-hidden">
+    <footer className="bg-gray-900 bg-gradient-to-r text-gray-300 py-10 md:py-14 overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 md:px-8 overflow-hidden">
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">

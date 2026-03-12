@@ -13,9 +13,9 @@ const projects = [
     github: "#",
   },
   {
-    title: "Personal Portfolio Website",
+    title: "Professional School Website",
     description:
-      "Clean, fully responsive personal portfolio designed to showcase projects and technical expertise.",
+      "Clean, fully responsive professional school website designed to showcase activities and modern environment.",
     image: "/portfolio.png",
     tech: [FaReact, SiTailwindcss],
     live: "#",

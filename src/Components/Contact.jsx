@@ -158,7 +158,7 @@ const Contact = () => {
         </motion.form>
 
         {/* BACKGROUND GRADIENT */}
-        <div className="absolute inset-0 bg-gradient-to-tr from-emerald-50 to-transparent rounded-3xl pointer-events-none"></div>
+        <div className="absolute inset-0 bg-gradient-to-tr from-emerald-70 to-transparent rounded-3xl pointer-events-none"></div>
       </div>
     </section>
   );
